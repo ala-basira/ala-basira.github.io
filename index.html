@@ -832,8 +832,7 @@ V.oswati=()=>{
     <h1>أسوتي</h1>
     <p class="lead">السيرة النبوية من المعرفة إلى الاقتداء.</p>
     <div class="src" style="text-align:center"><div class="ayah" style="font-size:24px">لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ</div><div class="ref">سورة الأحزاب، الآية 21</div></div>
-    <div class="btns"><a class="btn btn-p btn-sm" href="#bahith">اسأل أسوتي</a></div>
-    ${SIRA.filter(s=>stageCards(s).length).map(s=>`<a class="card sira-feature" href="#sira-${s.id}"><div class="meta"><span class="pill intro">جديد في أسوتي</span><span class="tag">${cardsWord(stageCards(s).length)}</span></div><h3>${esc(s.h||s.t)}</h3>${s.sub?`<p class="sira-sub sm">${esc(s.sub)}</p>`:""}<p style="color:var(--ink-2);font-size:14.5px">${stageCards(s).map(c=>esc(c.t)).join(" · ")}</p><span class="go">افتح البطاقات ←</span></a>`).join("")}
+    <div class="btns"><a class="btn btn-p btn-sm" href="#sira-mawlid">ابدأ من المحطة الأولى</a><a class="btn btn-s btn-sm" href="#bahith">اسأل أسوتي</a></div>
   </div>
   <div class="stack">
     <div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button role="tab" aria-selected="${oTab===k}" data-otab="${k}">${l}</button>`).join("")}</div>
@@ -1035,7 +1034,7 @@ V.teaching=()=>`<section class="view">
    <h3>وضعية: الاستشارة في العمل الجماعي</h3>
    <dl class="fields">
      <div><dt>السياق</dt><dd>فريق مدرسي يختلف أعضاؤه حول تنظيم نشاط ختام السنة.</dd></div>
-     <div><dt>السند</dt><dd>بطاقة «المشورة يوم الخندق» (MW-01)</dd></div>
+     <div><dt>السند</dt><dd>بطاقة «<a href="#sira-ghazawat-6">غزوة الأحزاب (الخندق) – الشورى والتعاون في الشدائد</a>»</dd></div>
      <div><dt>المطلوب</dt><dd>اقترح خطوات لاتخاذ القرار تستحضر قيمة الشورى، مع تعليل كل خطوة.</dd></div>
      <div><dt>معيار التقويم</dt><dd>استحضار السند · وضوح الخطوات · واقعية التطبيق</dd></div>
      <div><dt>المواءمة</dt><dd>${ph("مرجع المنهاج المغربي المتحقق منه")}</dd></div>
@@ -1709,11 +1708,11 @@ const TICKER=[
  {b:"جديد",t:"المحطة السابعة: الغزوات الكبرى وحماية الدعوة — من بدر إلى الخندق في سبع بطاقات",h:"#sira-ghazawat",i:"palm",g:1},
  {b:"أسوتي",t:"«أسوتي» متاح الآن في نسخة تجريبية",h:"#oswati",i:"steps"},
  {b:"الباحث الشرعي",t:"كل جواب يُعرض بنصه ومصدره وموضعه",h:"#bahith",i:"search"},
- {b:"أسوتي",t:"خمسة مواقف نبوية تُستخرج منها عشر مهارات حياتية",h:"#oswati",i:"steps",g:1},
- {b:"الشمائل",t:"خمس مواد من الشمائل المحمدية مع تخريجها",h:"#oswati",i:"flower"},
- {b:"اسأل أسوتي",t:"بنك أولي من عشرة أسئلة وأجوبة موثقة",h:"#bahith",i:"ask",g:1},
+ {b:"قيد الإعداد",t:"مواقف نبوية ومهاراتها الحياتية في «أسوتي»",h:"#oswati",i:"steps",g:1},
+ {b:"قيد المراجعة",t:"مواد من الشمائل المحمدية مع تخريجها",h:"#oswati",i:"flower"},
+ {b:"اسأل أسوتي",t:"الباحث يجيب من بطاقات السيرة مع الإحالة إلى مصادرها",h:"#bahith",i:"ask",g:1},
  {b:"للأستاذ",t:"بنك وضعيات وأنشطة للتدريس والتكوين الشرعي",h:"#teaching",i:"rehal"},
- {b:"قريبًا",t:"القرآن الكريم وعلومه · الحديث النبوي · الفقه وأصوله",h:"#home",i:"books",g:1},
+ {b:"قريبًا",t:"القرآن الكريم وعلومه · الحديث النبوي وعلومه · الاقتصاد الإسلامي",h:"#home",i:"books",g:1},
  {b:"منهجنا",t:"بحث وتعليم من مصادر معلومة، لا فتوى شخصية",h:"#about",i:"scroll"},
  {b:"خصوصيتك",t:"لا تُحفظ محادثاتك، والبلاغات بلا بيانات شخصية",h:"#policies",i:"shield",g:1},
 ];
